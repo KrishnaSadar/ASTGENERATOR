@@ -1,0 +1,11 @@
+# Python virtual environments and bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# C/C++ build artifacts
+*.exe
+*.obj
+*.o
+*.out
